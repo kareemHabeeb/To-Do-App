@@ -27,6 +27,7 @@ const App = () => {
     updatedTodo[index] = newText;
 
     setTodo(updatedTodo);
+
   };
 
   return (
@@ -51,11 +52,13 @@ const App = () => {
         </article>
 
         <article className="text-holder">
+          {todo.length === 0 ? (
+           <p>No Todo List</p>
+          ) : (
           <ul className="output">
             {todo.map((item, index) => (
               <li key={index}>
                 <span>{item}</span>
-
                 <div className="btn-group">
                   <button className="edit-btn" onClick={() => editTodo(index)}>
                     Edit
@@ -68,6 +71,7 @@ const App = () => {
               </li>
             ))}
           </ul>
+          )}
         </article>
       </article>
     </section>

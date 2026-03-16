@@ -136,3 +136,14 @@ li {
     cursor: pointer;
   }
 }
+
+p{
+  width: 100%;
+  font-size: 30px;
+  display: flex;
+  justify-content: center;
+  font-weight: bold;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: brown;
+
+}
